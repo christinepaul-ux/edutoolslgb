@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Outils éducatifs · Ecolint LGB</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <span class="brand-dot"></span>
+        <div>
+          <div class="brand-name">Ecolint LGB</div>
+          <div class="brand-sub" data-fr="Outils numériques pour enseignants" data-en="Digital tools for teachers">Outils numériques pour enseignants</div>
+        </div>
+      </div>
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-active">FR</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-other">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner">
+      <p class="hero-eyebrow" data-fr="Maternelle → IB · Tous domaines · Tous prix" data-en="Kindergarten → IB · All subjects · All prices">Maternelle → IB · Tous domaines · Tous prix</p>
+      <h1 class="hero-title" data-fr="Trouvez l'outil qu'il vous faut." data-en="Find the tool you need.">Trouvez l'outil<br>qu'il vous faut.</h1>
+      <div class="hero-search-wrap">
+        <input class="hero-search" id="searchInput" type="search"
+          placeholder="Rechercher un outil…"
+          data-placeholder-fr="Rechercher un outil…"
+          data-placeholder-en="Search for a tool…"
+          aria-label="Rechercher" />
+        <span class="search-icon">⌕</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTRES -->
+  <section class="filters-bar">
+    <div class="filters-inner">
+
+      <div class="filter-group">
+        <label class="filter-label" data-fr="Matière" data-en="Subject">Matière</label>
+        <div class="filter-pills" id="filterMatiere" role="group" aria-label="Filtrer par matière"></div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" data-fr="Cycle" data-en="Level">Cycle</label>
+        <div class="filter-pills" id="filterCycle" role="group" aria-label="Filtrer par cycle"></div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" data-fr="Prix" data-en="Price">Prix</label>
+        <div class="filter-pills" id="filterPrix" role="group" aria-label="Filtrer par prix"></div>
+      </div>
+
+      <div class="filter-group">
+        <label class="filter-label" data-fr="Langue" data-en="Language">Langue</label>
+        <div class="filter-pills" id="filterLangue" role="group" aria-label="Filtrer par langue"></div>
+      </div>
+
+      <button class="reset-btn" id="resetFilters" data-fr="Tout effacer" data-en="Clear all">Tout effacer</button>
+    </div>
+  </section>
+
+  <!-- RÉSULTATS -->
+  <main class="main-content">
+    <div class="results-meta">
+      <span class="results-count" id="resultsCount"></span>
+    </div>
+    <div class="cards-grid" id="cardsGrid" aria-live="polite"></div>
+    <div class="empty-state" id="emptyState" hidden>
+      <p class="empty-icon">◎</p>
+      <p class="empty-msg" data-fr="Aucun outil ne correspond à ces filtres." data-en="No tools match these filters.">Aucun outil ne correspond à ces filtres.</p>
+      <button class="reset-btn" onclick="resetAll()" data-fr="Effacer les filtres" data-en="Clear filters">Effacer les filtres</button>
+    </div>
+    <div class="loading-state" id="loadingState">
+      <div class="spinner"></div>
+      <p data-fr="Chargement des outils…" data-en="Loading tools…">Chargement des outils…</p>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p data-fr="Mis à jour régulièrement par Christine · Ecolint La Grande Boissière" data-en="Regularly updated by Christine · Ecolint La Grande Boissière">Mis à jour régulièrement par Christine · Ecolint La Grande Boissière</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
