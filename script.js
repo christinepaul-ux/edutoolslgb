@@ -8,7 +8,7 @@
  *    https://docs.google.com/spreadsheets/d/VOTRE_ID/export?format=csv&gid=0
  */
 
-const SHEET_CSV_URL = "REMPLACER_PAR_VOTRE_URL_CSV";
+const SHEET_CSV_URL = "https://docs.google.com/spreadsheets/d/e/2PACX-1vSu6GUPSHrFVcgjHQmm9hbP8N4S-hTrmz6FKG6t5NWhgTnfoR_6A9ZI4sbySTkt1bx80i7Op5scR88r/pub?gid=507466166&single=true&output=csv";
 
 // ─── ÉTAT GLOBAL ─────────────────────────────────────────────────────────────
 let allTools   = [];
