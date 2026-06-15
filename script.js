@@ -110,7 +110,7 @@ function buildFilters() {
   buildPillGroup("filterPrix", prix, "prix");
 
   // Langues
-  const langues = [...new Set(allTools.map(t => t.langue).filter(Boolean))].sort();
+const langues = ["FR", "EN"];
   buildPillGroup("filterLangue", langues, "langue");
 }
 
